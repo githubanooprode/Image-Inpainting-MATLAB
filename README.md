@@ -62,7 +62,7 @@ Compared with the basic Criminisi algorithm, this codebase experiments with:
 
 ## 🗂️ Code structure
 ```
-Generative-AI/
+Image-Inpainting-MATLAB/
 ├── main.m                                   # Batch run: loops over patch sizes 4..10
 ├── testSettings.m                           # All parameters for an experiment
 ├── ImageInpainting_Main_Simplified_2017.m   # Main algorithm loop
@@ -83,7 +83,7 @@ Generative-AI/
 1. Install **MATLAB** with the **Image Processing Toolbox** (used for `rgb2lab`, `lab2rgb`, `imread` and gradients).
 2. Clone the repository and open the folder in MATLAB:
    ```bash
-   git clone https://github.com/githubanooprode/Generative-AI.git
+   git clone https://github.com/githubanooprode/Image-Inpainting-MATLAB.git
    ```
 3. Add all subfolders to the path:
    ```matlab
